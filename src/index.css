@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #fafaeb;
+  --color-surface: #fafaeb;
+  --color-surface-bright: #fafaeb;
+  --color-surface-dim: #dadbcd;
+  --color-surface-white: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f5e6;
+  --color-surface-container: #eeefe0;
+  --color-surface-container-high: #e9e9db;
+  --color-surface-container-highest: #e3e3d5;
+  --color-surface-variant: #e3e3d5;
+
+  --color-on-background: #1a1c14;
+  --color-on-surface: #1a1c14;
+  --color-on-surface-variant: #3e4a3e;
+  --color-inverse-surface: #2f3128;
+  --color-inverse-on-surface: #f1f2e3;
+
+  --color-primary: #006b2b;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #068739;
+  --color-on-primary-container: #f7fff2;
+  --color-primary-fixed: #8dfa9d;
+  --color-primary-fixed-dim: #71dd83;
+  --color-on-primary-fixed: #002108;
+  --color-on-primary-fixed-variant: #00531f;
+  --color-surface-tint: #006e2c;
+  --color-inverse-primary: #71dd83;
+
+  --color-secondary: #7b5800;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fdc75a;
+  --color-on-secondary-container: #735200;
+  --color-secondary-fixed: #ffdea5;
+  --color-secondary-fixed-dim: #f3be52;
+  --color-on-secondary-fixed: #261900;
+  --color-on-secondary-fixed-variant: #5d4200;
+
+  --color-tertiary: #2f38ff;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #5660ff;
+  --color-on-tertiary-container: #fffbff;
+  --color-tertiary-fixed: #e0e0ff;
+  --color-tertiary-fixed-dim: #bec2ff;
+  --color-on-tertiary-fixed: #00006e;
+  --color-on-tertiary-fixed-variant: #0000ef;
+
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  --color-outline: #6e7a6d;
+  --color-outline-variant: #becaba;
+  --color-saffron-vibrant: #f97316;
+  --color-saffron-deep: #c2410c;
+
+  --font-sans: "Be Vietnam Pro", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    overflow-x: hidden;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.hero-gradient {
+  background: linear-gradient(
+    to top,
+    rgba(20, 24, 15, 0.94) 0%,
+    rgba(20, 24, 15, 0.62) 48%,
+    rgba(20, 24, 15, 0.22) 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

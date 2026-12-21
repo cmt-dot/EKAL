@@ -1,0 +1,306 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Project Directory - Gramothan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#fafaeb",
+                        "surface": "#fafaeb",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#2f3128",
+                        "on-surface-variant": "#3e4a3e",
+                        "outline-variant": "#becaba",
+                        "surface-container-low": "#f4f5e6",
+                        "on-secondary-container": "#735200",
+                        "tertiary-fixed-dim": "#bec2ff",
+                        "primary-fixed": "#8dfa9d",
+                        "on-tertiary-fixed": "#00006e",
+                        "tertiary-fixed": "#e0e0ff",
+                        "error": "#ba1a1a",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#00531f",
+                        "surface-container": "#eeefe0",
+                        "secondary-fixed-dim": "#f3be52",
+                        "inverse-primary": "#71dd83",
+                        "secondary-container": "#fdc75a",
+                        "on-surface": "#1a1c14",
+                        "secondary": "#7b5800",
+                        "primary-fixed-dim": "#71dd83",
+                        "surface-white": "#FFFFFF",
+                        "surface-dim": "#dadbcd",
+                        "on-secondary-fixed-variant": "#5d4200",
+                        "on-primary-fixed": "#002108",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e3e3d5",
+                        "on-error": "#ffffff",
+                        "primary-container": "#068739",
+                        "on-primary-container": "#f7fff2",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#5660ff",
+                        "background": "#fafaeb",
+                        "background-alt": "#F5F5F5",
+                        "primary": "#006b2b",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#006e2c",
+                        "surface-container-high": "#e9e9db",
+                        "surface-variant": "#e3e3d5",
+                        "inverse-on-surface": "#f1f2e3",
+                        "tertiary": "#2f38ff",
+                        "secondary-fixed": "#ffdea5",
+                        "outline": "#6e7a6d",
+                        "on-background": "#1a1c14",
+                        "on-secondary-fixed": "#261900",
+                        "saffron-vibrant": "#F97316",
+                        "on-tertiary-fixed-variant": "#0000ef",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#fffbff"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "gutter": "12px",
+                        "base": "8px",
+                        "card-padding": "24px",
+                        "container-padding": "20px",
+                        "stack-gap": "16px"
+                    },
+                    fontFamily: {
+                        "label-lg": ["Be Vietnam Pro"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "headline-xl": ["Be Vietnam Pro"],
+                        "headline-xl-mobile": ["Be Vietnam Pro"],
+                        "headline-md": ["Be Vietnam Pro"],
+                        "headline-lg": ["Be Vietnam Pro"],
+                        "label-md": ["Be Vietnam Pro"]
+                    },
+                    fontSize: {
+                        "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "600" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+                        "headline-xl": ["32px", { lineHeight: "40px", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "headline-xl-mobile": ["28px", { lineHeight: "36px", fontWeight: "700" }],
+                        "headline-md": ["20px", { lineHeight: "28px", fontWeight: "600" }],
+                        "headline-lg": ["24px", { lineHeight: "32px", fontWeight: "700" }],
+                        "label-md": ["12px", { lineHeight: "16px", fontWeight: "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32 font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top App Bar -->
+<header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm fixed top-0 w-full z-50 transition-all duration-300">
+<div class="flex justify-between items-center px-container-padding h-16 w-full max-w-md mx-auto md:max-w-7xl md:px-8">
+<div class="flex items-center gap-4">
+<button class="hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors rounded-full p-2 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="menu">menu</span>
+</button>
+<h1 class="font-headline-lg text-headline-lg font-bold text-primary dark:text-primary-fixed tracking-tight">Gramothan</h1>
+</div>
+<div class="flex items-center gap-2">
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-1 mr-4">
+<a class="px-4 py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">Home</a>
+<a class="px-4 py-2 rounded-full font-label-lg text-label-lg text-primary bg-primary-container/10 font-bold" href="#">Projects</a>
+<a class="px-4 py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">Impact</a>
+<a class="px-4 py-2 rounded-full font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high transition-colors" href="#">Updates</a>
+</nav>
+<button class="hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors rounded-full p-2 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-on-surface-variant dark:text-outline" data-icon="notifications">notifications</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-surface-container-high overflow-hidden cursor-pointer hover:ring-2 ring-primary transition-all">
+<img class="w-full h-full object-cover" data-alt="A small circular avatar placeholder image showing a subtle silhouette of a person against a light gray background in a modern minimalist style." src="https://lh3.googleusercontent.com/aida/ALJJyrC3hTM6djGGZtPf9C7gEx74ryo3BHVCctXMN_SHEXnxATUDJMnaZqKoycuGiERkaNG1iGkeD8P4HPNluvnOs9K3xmJkFqW4vgQhg_NkFa9lFwoA1jFwrf75WpMizduG8xSVd6vIYZ9RpK5BV2j0_n1dzbSWLr8_hEtVPCwoy9RkSf2Ex1YpWc2fKayBSktaer_taXb8N3j2yk1KiLt_mmyBKO071ubEf182oWFU4IwhE7yHdw" data-stitch-original-src="edeaf569f17905ef===../../assets/c2c0fa1d619f48c2f79b360cec984937ae29242f00f7f2ac3ddb3ce494f7b403.jpg">
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-24 px-container-padding max-w-md mx-auto md:max-w-7xl md:px-8 md:pt-32">
+<!-- Header Section -->
+<section class="mb-8">
+<h2 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface mb-2">Projects</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Discover active initiatives empowering rural communities.</p>
+</section>
+<!-- Search Bar -->
+<section class="mb-8 relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+</div>
+<input class="w-full h-14 pl-12 pr-4 bg-surface-white border border-outline-variant/50 rounded-xl font-body-md text-body-md text-on-surface placeholder-outline focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-shadow shadow-sm group-hover:shadow-md" placeholder="Search villages, states, or programs..." type="text">
+</section>
+<!-- Category Filters -->
+<section class="mb-10">
+<div class="flex overflow-x-auto gap-3 pb-4 no-scrollbar -mx-container-padding px-container-padding md:mx-0 md:px-0">
+<button class="flex-shrink-0 px-6 py-2.5 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm active:scale-95 transition-all">All Projects</button>
+<button class="flex-shrink-0 px-6 py-2.5 rounded-full bg-surface-white border border-outline-variant/30 text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-lowest hover:shadow-sm active:scale-95 transition-all">Digital Literacy</button>
+<button class="flex-shrink-0 px-6 py-2.5 rounded-full bg-surface-white border border-outline-variant/30 text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-lowest hover:shadow-sm active:scale-95 transition-all">Women Empowerment</button>
+<button class="flex-shrink-0 px-6 py-2.5 rounded-full bg-surface-white border border-outline-variant/30 text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-lowest hover:shadow-sm active:scale-95 transition-all">Resource Centers</button>
+<button class="flex-shrink-0 px-6 py-2.5 rounded-full bg-surface-white border border-outline-variant/30 text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-container-lowest hover:shadow-sm active:scale-95 transition-all">Agriculture</button>
+</div>
+</section>
+<!-- Project Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-stack-gap">
+<!-- Card 1 -->
+<article class="bg-surface-white rounded-2xl border border-outline-variant/20 p-card-padding shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300 relative overflow-hidden group cursor-pointer flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-container/10">
+<span class="material-symbols-outlined text-[16px] text-tertiary" data-icon="computer">computer</span>
+<span class="font-label-md text-label-md text-tertiary">Digital Literacy</span>
+</div>
+<span class="px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-primary-container/10 text-primary">Active</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2 group-hover:text-primary transition-colors">Ekal On Wheels</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline" data-icon="location_on">location_on</span>
+                        Multiple States
+                    </p>
+</div>
+<div class="flex justify-between items-center mt-4 pt-4 border-t border-outline-variant/20">
+<div class="flex -space-x-2">
+<img class="w-8 h-8 rounded-full border-2 border-surface-white object-cover" data-alt="Small circular profile picture of a rural Indian student smiling in front of a computer screen, natural lighting." src="https://lh3.googleusercontent.com/aida/ALJJyrDiDQr-ujJpQ7mXBjouBZPr7VybcxcnF4eUIcQrE6Ecqbl2DV3bJmpVH5nWTojB0GeKTVu_9v6bNsf8OqbmNKp5U-rCuI9-57OvbOTU0Zw_DCYKAGKMrbW5NTKhH7r3Hg1JhS10cmBjt4ZIUI1zMZ6ku3p-g5tcyp2dQpfdgREwJsVG5UeBT64YnzDAKDsxd5WJ3YoUmJiTbHXIJLBLmwFDtvZQx3SMsorl7siQ1MI7pdEVnlk" data-stitch-original-src="8eb9995e6e9742bc===../../assets/4d8845aac366b766dccb53bd70e44b97a12b3af2a71b5ef1d62d7b7cd335d3c5.jpg">
+<img class="w-8 h-8 rounded-full border-2 border-surface-white object-cover" data-alt="Small circular profile picture of a rural trainer in a bright village setting." src="https://lh3.googleusercontent.com/aida/ALJJyrD_WID-BGeF4WKKL4YSF7qwiT5f4l0vU4MRVL5Tger1MsiZ-FJiKXdS9cTG4vJ1EFmuVHi-iJHYOuVSlygPDh-85C-Au84yagEyEZDfo5P4uQtJllqODsKUDEJ9W7ujEzC5lD1q-E3FnK2_42xtc3_Ipptc5aRBRm1jjcaXTh2o-AaOcPYyjmXZCL00fhoKUi2q6eWD956O4dA6ck51e40uHreraMf5h16P9PKTs1OuZUwpUrI" data-stitch-original-src="6c43e8205f95f884===../../assets/835f8d66d665d55039ebf2309deeab1f014abdd8351b2407441c7c2c12e4e8f9.jpg">
+<div class="w-8 h-8 rounded-full border-2 border-surface-white bg-surface-container-high flex items-center justify-center text-xs font-medium text-on-surface-variant">+2k</div>
+</div>
+<button class="text-primary font-label-lg text-label-lg flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                        Learn More <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-white rounded-2xl border border-outline-variant/20 p-card-padding shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300 relative overflow-hidden group cursor-pointer flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/20">
+<span class="material-symbols-outlined text-[16px] text-secondary" data-icon="group">group</span>
+<span class="font-label-md text-label-md text-secondary">Women Empowerment</span>
+</div>
+<span class="px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-primary-container/10 text-primary">Active</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2 group-hover:text-primary transition-colors">Women Empowerment Center (WEC)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline" data-icon="location_on">location_on</span>
+                        Uttar Pradesh
+                    </p>
+</div>
+<div class="flex justify-between items-center mt-4 pt-4 border-t border-outline-variant/20">
+<div class="flex -space-x-2">
+<img class="w-8 h-8 rounded-full border-2 border-surface-white object-cover" data-alt="Small circular profile picture of an Indian woman working on a sewing machine, well-lit indoor setting." src="https://lh3.googleusercontent.com/aida/ALJJyrD7qI8z4V_GcTde0Qd08tyC5JDDIfIT__hRWAJB0SVJzQZZBqf0KdZ6rHYet0ip4NvON5bh47uWnDDaoOiM11tApBAbpRUh2WTcqwipDFZFNg-RMs0n09xLJGlz37050azxLbRI1N_UfHIVRMnPg-LOQcJYoarFDnbbIvMCwsutyaklrIPvfFmWOp_w2iMj_DkKTdUb3AL_aDEg_CIfuLugNEq5KE5Y3Yu6Yv0dCUQlr8op0Yg" data-stitch-original-src="45fc7bef4e4bb7f2===../../assets/ceda97b43b0a79738a2d86aeaa72fc08d17dbf709c46816540fc8e0d1666604b.jpg">
+<div class="w-8 h-8 rounded-full border-2 border-surface-white bg-surface-container-high flex items-center justify-center text-xs font-medium text-on-surface-variant">+500</div>
+</div>
+<button class="text-primary font-label-lg text-label-lg flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                        Learn More <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-white rounded-2xl border border-outline-variant/20 p-card-padding shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300 relative overflow-hidden group cursor-pointer flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="hub">hub</span>
+<span class="font-label-md text-label-md text-primary">Resource Centers</span>
+</div>
+<span class="px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-outline-variant/30 text-on-surface-variant">Completed</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2 group-hover:text-primary transition-colors">Gramothan Resource Center (GRC)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline" data-icon="location_on">location_on</span>
+                        Jharkhand
+                    </p>
+</div>
+<div class="flex justify-between items-center mt-4 pt-4 border-t border-outline-variant/20">
+<div class="text-sm font-medium text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-saffron-vibrant" data-icon="check_circle">check_circle</span>
+                        Successfully Handed Over
+                    </div>
+<button class="text-primary font-label-lg text-label-lg flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                        View Report <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="bg-surface-white rounded-2xl border border-outline-variant/20 p-card-padding shadow-[0_4px_20px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300 relative overflow-hidden group cursor-pointer flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-4">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary/10">
+<span class="material-symbols-outlined text-[16px] text-primary" data-icon="eco">eco</span>
+<span class="font-label-md text-label-md text-primary">Sustainable Agriculture</span>
+</div>
+<span class="px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-primary-container/10 text-primary">Active</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2 group-hover:text-primary transition-colors">Nutritional Garden (Poshan Vatika)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline" data-icon="location_on">location_on</span>
+                        Odisha
+                    </p>
+</div>
+<div class="flex justify-between items-center mt-4 pt-4 border-t border-outline-variant/20">
+<div class="w-full mr-4">
+<div class="flex justify-between text-xs mb-1 font-medium text-on-surface-variant">
+<span>Progress</span>
+<span>75%</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-1.5">
+<div class="bg-primary h-1.5 rounded-full" style="width: 75%"></div>
+</div>
+</div>
+<button class="text-primary font-label-lg text-label-lg flex items-center gap-1 group-hover:translate-x-1 transition-transform whitespace-nowrap">
+                        Learn More <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</article>
+</section>
+</main>
+<!-- Bottom Nav Bar (Mobile Only) -->
+<nav class="md:hidden bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-xl border-t border-outline-variant/20 shadow-[0_-4px_20px_rgba(0,0,0,0.04)] fixed bottom-0 left-0 w-full z-40 flex justify-around items-center px-4 pb-safe h-20 rounded-t-xl">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline w-16 h-16 hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full active:scale-90 transition-all duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-md text-label-md">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold w-16 h-16 bg-primary-container/10 dark:bg-primary-fixed-dim/10 rounded-full active:scale-90 transition-all duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="account_tree" data-weight="fill" style="font-variation-settings: &#39;FILL&#39; 1;">account_tree</span>
+<span class="font-label-md text-label-md">Projects</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline w-16 h-16 hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full active:scale-90 transition-all duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="monitoring">monitoring</span>
+<span class="font-label-md text-label-md">Impact</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline w-16 h-16 hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full active:scale-90 transition-all duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="dynamic_feed">dynamic_feed</span>
+<span class="font-label-md text-label-md">Updates</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline w-16 h-16 hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full active:scale-90 transition-all duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-label-md text-label-md">Profile</span>
+</button>
+</nav>
+</body></html>

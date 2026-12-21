@@ -1,0 +1,6 @@
+{
+  "name": "Gramothan",
+  "description": "Ekal Gramothan Foundation — Empowering rural India through digital literacy, women empowerment, sustainable agriculture, and skill development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

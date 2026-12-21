@@ -1,0 +1,376 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Ekal Gramothan - Impact Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#fafaeb",
+                      "surface": "#fafaeb",
+                      "on-error-container": "#93000a",
+                      "inverse-surface": "#2f3128",
+                      "on-surface-variant": "#3e4a3e",
+                      "outline-variant": "#becaba",
+                      "surface-container-low": "#f4f5e6",
+                      "on-secondary-container": "#735200",
+                      "tertiary-fixed-dim": "#bec2ff",
+                      "primary-fixed": "#8dfa9d",
+                      "on-tertiary-fixed": "#00006e",
+                      "tertiary-fixed": "#e0e0ff",
+                      "error": "#ba1a1a",
+                      "on-primary": "#ffffff",
+                      "on-primary-fixed-variant": "#00531f",
+                      "surface-container": "#eeefe0",
+                      "secondary-fixed-dim": "#f3be52",
+                      "inverse-primary": "#71dd83",
+                      "secondary-container": "#fdc75a",
+                      "on-surface": "#1a1c14",
+                      "secondary": "#7b5800",
+                      "primary-fixed-dim": "#71dd83",
+                      "surface-white": "#FFFFFF",
+                      "surface-dim": "#dadbcd",
+                      "on-secondary-fixed-variant": "#5d4200",
+                      "on-primary-fixed": "#002108",
+                      "error-container": "#ffdad6",
+                      "surface-container-highest": "#e3e3d5",
+                      "on-error": "#ffffff",
+                      "primary-container": "#068739",
+                      "on-primary-container": "#f7fff2",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-container": "#5660ff",
+                      "background": "#fafaeb",
+                      "background-alt": "#F5F5F5",
+                      "primary": "#006b2b",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-tint": "#006e2c",
+                      "surface-container-high": "#e9e9db",
+                      "surface-variant": "#e3e3d5",
+                      "inverse-on-surface": "#f1f2e3",
+                      "tertiary": "#2f38ff",
+                      "secondary-fixed": "#ffdea5",
+                      "outline": "#6e7a6d",
+                      "on-background": "#1a1c14",
+                      "on-secondary-fixed": "#261900",
+                      "saffron-vibrant": "#F97316",
+                      "on-tertiary-fixed-variant": "#0000ef",
+                      "on-secondary": "#ffffff",
+                      "on-tertiary-container": "#fffbff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px",
+                      "2xl": "1rem"
+              },
+              "spacing": {
+                      "gutter": "12px",
+                      "base": "8px",
+                      "card-padding": "24px",
+                      "container-padding": "20px",
+                      "stack-gap": "16px"
+              },
+              "fontFamily": {
+                      "label-lg": [
+                              "Be Vietnam Pro"
+                      ],
+                      "body-md": [
+                              "Be Vietnam Pro"
+                      ],
+                      "body-lg": [
+                              "Be Vietnam Pro"
+                      ],
+                      "headline-xl": [
+                              "Be Vietnam Pro"
+                      ],
+                      "headline-xl-mobile": [
+                              "Be Vietnam Pro"
+                      ],
+                      "headline-md": [
+                              "Be Vietnam Pro"
+                      ],
+                      "headline-lg": [
+                              "Be Vietnam Pro"
+                      ],
+                      "label-md": [
+                              "Be Vietnam Pro"
+                      ]
+              },
+              "fontSize": {
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-xl": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-xl-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body { background-color: #F5F5F5; }
+        .glass-panel { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .icon-fill { font-variation-settings: 'FILL' 1; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface pb-32">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center px-container-padding h-16 w-full max-w-md mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">person</span>
+</div>
+<h1 class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">Gramothan</h1>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-container-high transition-colors active:scale-95">
+<span class="material-symbols-outlined text-on-surface-variant">notifications</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="w-full max-w-md mx-auto px-container-padding pt-24 pb-safe space-y-stack-gap">
+<div class="space-y-2">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Impact Overview</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Measuring our progress across rural India.</p>
+</div>
+<!-- Key Stats Grid -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-white rounded-2xl p-4 shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-saffron-vibrant mb-2 text-3xl">woman</span>
+<h3 class="font-headline-xl-mobile text-headline-xl-mobile text-primary">45k+</h3>
+<p class="font-label-md text-label-md text-on-surface-variant mt-1 uppercase">Women Beneficiaries</p>
+</div>
+<div class="bg-surface-white rounded-2xl p-4 shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-secondary mb-2 text-3xl">school</span>
+<h3 class="font-headline-xl-mobile text-headline-xl-mobile text-primary">120k</h3>
+<p class="font-label-md text-label-md text-on-surface-variant mt-1 uppercase">Students Trained</p>
+</div>
+<div class="bg-surface-white rounded-2xl p-4 shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30 flex flex-col items-center justify-center text-center col-span-2">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary text-3xl">agriculture</span>
+<h3 class="font-headline-xl-mobile text-headline-xl-mobile text-primary">15,000+</h3>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase">Farmers Trained in Organic Methods</p>
+</div>
+</div>
+<!-- Charts Section -->
+<div class="space-y-stack-gap">
+<!-- Bar Chart Card -->
+<div class="bg-surface-white rounded-2xl p-card-padding shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md mb-4 text-on-surface">Villages Covered Growth</h3>
+<div class="relative h-48 w-full">
+<canvas id="villagesChart"></canvas>
+</div>
+</div>
+<!-- Pie Chart Card -->
+<div class="bg-surface-white rounded-2xl p-card-padding shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md mb-4 text-on-surface">Project-wise Impact</h3>
+<div class="relative h-48 w-full flex justify-center">
+<canvas id="impactPieChart"></canvas>
+</div>
+</div>
+</div>
+<!-- Map Visualization Placeholder -->
+<div class="bg-surface-white rounded-2xl p-card-padding shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md mb-4 text-on-surface">State-wise Reach</h3>
+<div class="w-full h-48 bg-surface-container-high rounded-xl overflow-hidden relative">
+<img class="w-full h-full object-cover opacity-60" data-alt="A stylized graphic map of India highlighting different states in varying shades of green to represent data density, set against a clean white background." src="https://lh3.googleusercontent.com/aida/ALJJyrAmD_C2R3tPXYg-qYf_LKQQ1get5fKuC0_HkV-lKWfvtUwTOCxXkCLY-Dx0ZBmTLqQdpJj8suhyQo4qqznnXUaeLNOCkiCzrxGOc3DWnnjqb0nYfd0OhFW3nW79YaYFBNpg-BrIDj4vJbskEDw-lJz6nc8fTRARQQEelMQlEPMGxx3rPgxiZ6ipo6ZpYsgnBSQyrztdOqIgGivvbD-q5gmapBi-u7ApZ9sn9hYY6Z2-u-irvyo" data-stitch-original-src="259917751282e5d9===../../assets/1b771986fa9e968885f4ed3e3ae5df877f7cf7486e10282fc38d4712e69a5bf5.jpg">
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="px-4 py-2 bg-surface-white/90 backdrop-blur rounded-full font-label-lg text-label-lg text-primary shadow-sm border border-outline-variant/20">India Operations</span>
+</div>
+</div>
+</div>
+<!-- Success Story Card -->
+<div class="bg-surface-white rounded-2xl shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30 overflow-hidden">
+<div class="h-40 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A rural Indian woman smiling warmly while working in a vibrant green agricultural field, representing a success story." src="https://lh3.googleusercontent.com/aida/ALJJyrBbg_-AJCPFQj-TmVkT37emJ1NdHNuMyeXnroMWSQiT-uIndpcJXwMnIqB50h0t2PZXrk0BEH3Wu1IzDkekmFLVNcWaDuILeCKKO6LvBfSliYjpPn_QIsPeMlbPSj6RAZNkXT7BdHPSM97Q-CsU_99zfzBRUFZnrDcF1giE3C9zKYgqcepOxf7tvmUVNqErGIksJS-aln9T7f67aYK-FLYPIs0XVKQpkz598ssrhZMVDy5vLns" data-stitch-original-src="efbc18898a2ccb39===../../assets/187be2c2351c51d7f4bec1b0ceb1f83f993631b5e0335c0df97efc3c29e0e1da.jpg">
+<div class="absolute top-4 left-4 bg-primary/10 backdrop-blur-md px-3 py-1 rounded-full border border-primary/20">
+<span class="font-label-md text-label-md text-on-primary">Success Story</span>
+</div>
+</div>
+<div class="p-card-padding">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-2">Empowering Artisans in Jharkhand</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-2">How our skills training program transformed a local community of weavers, doubling their income.</p>
+<a class="inline-flex items-center font-label-lg text-label-lg text-primary hover:text-primary-container transition-colors" href="#">
+                    Read Full Story
+                    <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</main>
+<!-- Bottom Nav Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-40 bg-surface/90 dark:bg-surface-dim/90 backdrop-blur-xl border-t border-outline-variant/20 rounded-t-xl shadow-[0_-4px_20px_rgba(0,0,0,0.04)]">
+<div class="flex justify-around items-center px-4 pb-safe h-20 max-w-md mx-auto">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full p-2 w-16 h-16 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full p-2 w-16 h-16 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined">account_tree</span>
+<span class="font-label-md text-label-md mt-1">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full p-2 w-16 h-16 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined icon-fill">monitoring</span>
+<span class="font-label-md text-label-md mt-1">Impact</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full p-2 w-16 h-16 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined">dynamic_feed</span>
+<span class="font-label-md text-label-md mt-1">Updates</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline hover:bg-primary-container/10 dark:hover:bg-primary-fixed-dim/10 rounded-full p-2 w-16 h-16 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-md text-label-md mt-1">Profile</span>
+</a>
+</div>
+</nav>
+<!-- FAB -->
+<button class="fixed bottom-24 right-4 z-40 w-14 h-14 bg-saffron-vibrant rounded-full shadow-[0_8px_24px_rgba(249,115,22,0.3)] flex items-center justify-center hover:scale-105 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-white icon-fill text-2xl">favorite</span>
+</button>
+<script>
+        // Chart.js Configuration
+        document.addEventListener("DOMContentLoaded", function() {
+            
+            // Shared config
+            Chart.defaults.font.family = "'Be Vietnam Pro', sans-serif";
+            Chart.defaults.color = '#3e4a3e'; // on-surface-variant
+
+            // Bar Chart: Villages
+            const ctxVillages = document.getElementById('villagesChart').getContext('2d');
+            new Chart(ctxVillages, {
+                type: 'bar',
+                data: {
+                    labels: ['2020', '2021', '2022', '2023', '2024'],
+                    datasets: [{
+                        label: 'Villages Covered',
+                        data: [1200, 2500, 4800, 7500, 10000],
+                        backgroundColor: '#006b2b', // primary
+                        borderRadius: 4,
+                        barPercentage: 0.6
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: { color: '#e3e3d5' }, // surface-variant
+                            border: { display: false }
+                        },
+                        x: {
+                            grid: { display: false },
+                            border: { display: false }
+                        }
+                    }
+                }
+            });
+
+            // Pie Chart: Project Impact
+            const ctxImpact = document.getElementById('impactPieChart').getContext('2d');
+            new Chart(ctxImpact, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Education', 'Health', 'Agriculture', 'Skills'],
+                    datasets: [{
+                        data: [45, 20, 25, 10],
+                        backgroundColor: [
+                            '#006b2b', // primary
+                            '#F97316', // saffron-vibrant
+                            '#fdc75a', // secondary-container
+                            '#5660ff'  // tertiary-container
+                        ],
+                        borderWidth: 0,
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '65%',
+                    plugins: {
+                        legend: {
+                            position: 'right',
+                            labels: {
+                                usePointStyle: true,
+                                padding: 16,
+                                font: { size: 12 }
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body></html>
